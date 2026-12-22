@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile | Our little gang ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Itim&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="profile">
+  <header class="navbar">
+    <a class="logo" href="index.html">Our little gang <span>♡</span></a>
+    <nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="trips.html">แพลนเที่ยว</a>
+      <a href="places.html">สถานที่</a>
+      <a href="albums.html">อัลบั้มรูป</a>
+      <a href="memories.html">ความทรงจำ</a>
+      <a href="members.html">สมาชิก</a>
+    </nav>
+  </header>
+
+  <main class="profile-page">
+    <p class="album-eyebrow">THIS IS ME ♡</p>
+    <h1>โปรไฟล์ของฉัน</h1>
+    <p>มาแนะนำตัวให้เพื่อน ๆ รู้จักกันเถอะ</p>
+
+    <section class="profile-card">
+      <img id="profilePreview"
+        src="https://placehold.co/160x160/e9def8/75658d?text=♡"
+        alt="Profile picture">
+
+      <label for="profileImage">เลือกรูปโปรไฟล์</label>
+      <input id="profileImage" type="file" accept="image/*">
+
+      <label for="profileName">ชื่อเล่น</label>
+      <input id="profileName" maxlength="30" placeholder="ชื่อที่อยากให้เพื่อนเรียก">
+
+      <label for="profileBio">แนะนำตัว</label>
+      <textarea id="profileBio" maxlength="150"
+        placeholder="สวัสดี เราชอบเที่ยวและถ่ายรูป ♡"></textarea>
+
+      <label for="profileEmoji">อีโมจิประจำตัว</label>
+      <input id="profileEmoji" maxlength="5" placeholder="🌷">
+
+      <button id="saveProfile" type="button">บันทึกโปรไฟล์ ♡</button>
+      <p id="profileMessage"></p>
+    </section>
+  </main>
+
+  <script src="profile.js"></script>
+</body>
+</html>

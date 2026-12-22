@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#A9CDE5">
+  <title>อัลบั้มของเรา | Our little gang ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Itim&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="album-system.js" defer></script>
+</head>
+
+<body data-page="albums">
+
+  <div id="app">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <a class="logo" href="index.html">
+        Our little gang <span>♡</span>
+      </a>
+
+      <nav>
+        <a href="index.html">หน้าแรก</a>
+        <a href="trips.html">แพลนเที่ยว</a>
+        <a href="places.html">สถานที่</a>
+        <a href="albums.html" class="active">อัลบั้มรูป</a>
+        <a href="memories.html">ความทรงจำ</a>
+        <a href="settings.html">ตั้งค่า</a>
+      </nav>
+
+      <a class="lang-btn" href="index.html">EN / English</a>
+    </header>
+
+    <main class="album-page">
+
+      <!-- PAGE TITLE -->
+      <section class="album-heading">
+        <div>
+          <p class="album-eyebrow">LITTLE MOMENTS, BIG MEMORIES ♡</p>
+          <h1>อัลบั้มรูปของเรา</h1>
+          <p>ทุกทริป ทุกภาพถ่าย และทุกความทรงจำที่อยากเก็บไว้ด้วยกัน</p>
+        </div>
+
+        <button id="openCreateAlbum" class="album-create-btn">
+          ＋ สร้างอัลบั้มใหม่
+        </button>
+      </section>
+
+      <!-- SEARCH AND FILTER -->
+      <section class="album-toolbar">
+        <input
+          id="albumSearch"
+          type="search"
+          placeholder="⌕  ค้นหาอัลบั้ม..."
+        >
+
+        <select id="albumFilter">
+          <option value="all">อัลบั้มทั้งหมด</option>
+          <option value="private">ส่วนตัว</option>
+          <option value="invite">เชิญเพื่อน</option>
+          <option value="group">กลุ่มทั้งหมด</option>
+        </select>
+      </section>
+
+      <!-- ALBUM LIST -->
+      <section id="albumGrid" class="album-grid">
+        <div class="empty-albums">
+          <div class="empty-icon">♡</div>
+          <h2>ยังไม่มีอัลบั้มเลย</h2>
+          <p>มาเริ่มเก็บความทรงจำแรกของพวกเรากันเถอะ</p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- CREATE ALBUM MODAL -->
+    <div id="createAlbumModal" class="modal hidden">
+      <div class="modal-content">
+
+        <button id="closeCreateAlbum" class="close-modal">×</button>
+
+        <p class="album-eyebrow">CREATE YOUR ALBUM ♡</p>
+        <h2>สร้างอัลบั้มใหม่</h2>
+
+        <form id="createAlbumForm">
+
+          <label for="albumName">ชื่ออัลบั้ม</label>
+          <input
+            id="albumName"
+            required
+            maxlength="60"
+            placeholder="เช่น ทะเลกับแก๊งเพื่อน"
+          >
+
+          <label for="albumDescription">คำอธิบาย</label>
+          <textarea
+            id="albumDescription"
+            placeholder="เขียนเรื่องราวของอัลบั้มนี้..."
+          ></textarea>
+
+          <label for="albumPrivacy">สิทธิ์การเข้าถึง</label>
+          <select id="albumPrivacy">
+            <option value="private">ส่วนตัว — เจ้าของและ Admin</option>
+            <option value="invite">เชิญเพื่อน — เลือกสมาชิก</option>
+            <option value="group">กลุ่มทั้งหมด — สมาชิกที่ได้รับอนุญาต</option>
+          </select>
+
+          <div id="inviteFriendsArea" class="hidden">
+            <label for="inviteFriends">ชื่อเพื่อนที่ต้องการเชิญ</label>
+            <input
+              id="inviteFriends"
+              placeholder="ใส่ชื่อเพื่อนคั่นด้วยเครื่องหมายจุลภาค"
+            >
+            <small>ตัวอย่าง: May, Jane, Mint</small>
+          </div>
+
+          <label for="albumCover">รูปหน้าปก</label>
+          <input id="albumCover" type="file" accept="image/*">
+
+          <button type="submit">สร้างอัลบั้ม ♡</button>
+
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
